@@ -1,28 +1,158 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wiz Rumble – in arrivo</title>
-<meta name="description" content="Wiz Rumble, il gioco di duelli tra maghi per smartphone. In arrivo.">
-<style>
-  :root { color-scheme: dark; }
-  * { box-sizing: border-box; }
-  body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
-         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #f1ecff; text-align: center; padding: 24px;
-         background: radial-gradient(circle at 50% 35%, #3b2470 0%, #1a1033 55%, #0c0819 100%); }
-  h1 { font-size: clamp(2.6rem, 11vw, 5.5rem); margin: 0; letter-spacing: .04em; text-transform: uppercase;
-       background: linear-gradient(180deg, #ffe9a8, #f0a830); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .tag { font-size: clamp(1rem, 4vw, 1.3rem); opacity: .85; margin: 12px 0 28px; }
-  .soon { display: inline-block; padding: 10px 22px; border: 1px solid #f0a83088; border-radius: 999px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
-  footer { position: fixed; bottom: 16px; font-size: .85rem; opacity: .7; }
-  a { color: #ffd27a; }
-</style>
+<title>Wiz Rumble – A school of magic, card duels and adventure</title>
+<meta name="claude:search" content="Preview of the Wiz Rumble game website: a dark purple and gold landing page with the game logo over a painted castle, sections about the story, the school, lessons as mini-games, card duels, the cat companion and the characters. It works like a coming-soon page for a mobile game, in seven languages.">
+<meta name="description" content="Wiz Rumble is a fantasy adventure for smartphones: explore a school of magic, play lessons as mini-games and win strategic card duels. Coming soon.">
+<meta property="og:title" content="Wiz Rumble">
+<meta property="og:description" content="A school of magic, lessons as mini-games and strategic card duels. Coming soon to smartphones.">
+<meta property="og:image" content="https://wizrumble.com/img/castello-montagna.webp">
+<link rel="icon" href="img/logo.webp">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Wiz Rumble</h1>
-  <p class="tag">Il gioco di duelli tra maghi per smartphone.</p>
-  <span class="soon">In arrivo</span>
-  <footer><a href="privacy.html">Privacy Policy</a> · <a href="mailto:game@wizrumble.com">game@wizrumble.com</a></footer>
+
+<header class="top">
+  <a href="#" class="top-logo"><img src="img/logo.webp" alt="Wiz Rumble"></a>
+  <nav class="top-nav">
+    <a href="#story" data-i18n="nav_story">Story</a>
+    <a href="#school" data-i18n="nav_school">School</a>
+    <a href="#lessons" data-i18n="nav_lessons">Lessons</a>
+    <a href="#duels" data-i18n="nav_duels">Duels</a>
+    <a href="#more" data-i18n="nav_more">More</a>
+  </nav>
+  <label class="lang">
+    <span class="sr" data-i18n="footer_lang">Language</span>
+    <select id="lang" aria-label="Language">
+      <option value="en">English</option>
+      <option value="it">Italiano</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="de">Deutsch</option>
+      <option value="pt">Português</option>
+      <option value="zh">简体中文</option>
+    </select>
+  </label>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="sparkles"></div>
+  <div class="hero-in">
+    <img class="hero-logo" src="img/logo.webp" alt="Wiz Rumble">
+    <span class="badge" data-i18n="hero_badge">Coming soon to smartphones</span>
+    <h1 data-i18n="hero_title">Learn magic. Win duels. Save your school.</h1>
+    <p data-i18n="hero_text">A colorful fantasy adventure: explore a school of magic, turn every lesson into a mini-game and beat your rivals in strategic card duels.</p>
+    <a class="btn" href="#story" data-i18n="hero_cta">Discover the game</a>
+  </div>
+  <a class="scroll" href="#story" aria-label="Scroll"></a>
+</section>
+
+<section id="story" class="story">
+  <div class="story-in reveal">
+    <span class="kicker" data-i18n="story_kicker">The story</span>
+    <h2 data-i18n="story_title">The gates are about to open again</h2>
+    <p data-i18n="story_text1"></p>
+    <p data-i18n="story_text2"></p>
+  </div>
+</section>
+
+<section id="school" class="feat">
+  <div class="feat-text reveal">
+    <span class="kicker" data-i18n="school_kicker">Explore</span>
+    <h2 data-i18n="school_title"></h2>
+    <p data-i18n="school_text"></p>
+    <ul class="ticks">
+      <li data-i18n="school_li1"></li>
+      <li data-i18n="school_li2"></li>
+      <li data-i18n="school_li3"></li>
+    </ul>
+  </div>
+  <div class="feat-media reveal">
+    <div class="phone"><img src="img/shot-cortile.webp" alt="" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="lessons" class="feat flip">
+  <div class="feat-text reveal">
+    <span class="kicker" data-i18n="lessons_kicker">Lessons</span>
+    <h2 data-i18n="lessons_title"></h2>
+    <p data-i18n="lessons_text"></p>
+    <ul class="ticks">
+      <li data-i18n="lessons_li1"></li>
+      <li data-i18n="lessons_li2"></li>
+      <li data-i18n="lessons_li3"></li>
+    </ul>
+  </div>
+  <div class="feat-media reveal">
+    <div class="phone"><img src="img/shot-aula.webp" alt="" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="duels" class="duels">
+  <div class="duels-in reveal">
+    <span class="kicker" data-i18n="duels_kicker">Duels</span>
+    <h2 data-i18n="duels_title"></h2>
+    <p class="lead" data-i18n="duels_text"></p>
+    <div class="cards">
+      <figure class="card fire"><img src="img/carta-01-ictus-flammae.webp" alt="" loading="lazy"><figcaption data-i18n="duels_fire"></figcaption></figure>
+      <figure class="card bolt"><img src="img/carta-05-fulmen.webp" alt="" loading="lazy"><figcaption data-i18n="duels_lightning"></figcaption></figure>
+      <figure class="card energy"><img src="img/carta-09-radius.webp" alt="" loading="lazy"><figcaption data-i18n="duels_energy"></figcaption></figure>
+    </div>
+    <ul class="ticks row">
+      <li data-i18n="duels_li1"></li>
+      <li data-i18n="duels_li2"></li>
+      <li data-i18n="duels_li3"></li>
+    </ul>
+  </div>
+</section>
+
+<section class="duo">
+  <div class="tile reveal">
+    <img class="tile-img" src="img/gatto.webp" alt="" loading="lazy">
+    <span class="kicker" data-i18n="pet_kicker">Companion</span>
+    <h3 data-i18n="pet_title"></h3>
+    <p data-i18n="pet_text"></p>
+  </div>
+  <div class="tile reveal">
+    <img class="tile-img wide" src="img/personaggi.webp" alt="" loading="lazy">
+    <span class="kicker" data-i18n="hero2_kicker">Your wizard</span>
+    <h3 data-i18n="hero2_title"></h3>
+    <p data-i18n="hero2_text"></p>
+  </div>
+</section>
+
+<section id="more" class="more">
+  <h2 class="reveal" data-i18n="more_title">And there is more</h2>
+  <div class="chips reveal">
+    <div class="chip"><span>♞</span><b data-i18n="more_1"></b></div>
+    <div class="chip"><span>🎟️</span><b data-i18n="more_2"></b></div>
+    <div class="chip"><span>✅</span><b data-i18n="more_3"></b></div>
+    <div class="chip"><span>📖</span><b data-i18n="more_4"></b></div>
+    <div class="chip"><span>✉️</span><b data-i18n="more_5"></b></div>
+    <div class="chip"><span>🌍</span><b data-i18n="more_6"></b></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="cta-bg"></div>
+  <div class="cta-in reveal">
+    <h2 data-i18n="cta_title">Wiz Rumble is on its way</h2>
+    <p data-i18n="cta_text"></p>
+    <a class="btn" href="mailto:game@wizrumble.com">game@wizrumble.com</a>
+  </div>
+</section>
+
+<footer class="foot">
+  <img src="img/logo.webp" alt="Wiz Rumble">
+  <p class="note" data-i18n="shot_note">Images from the game in development.</p>
+  <p><a href="privacy.html" data-i18n="footer_privacy">Privacy Policy</a> · <a href="mailto:game@wizrumble.com">game@wizrumble.com</a></p>
+  <p class="copy">© 2026 Wiz Rumble</p>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
