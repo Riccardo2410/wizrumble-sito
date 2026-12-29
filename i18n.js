@@ -344,3 +344,52 @@ window.WR_TEXT = {
     footer_privacy: "隐私政策", footer_lang: "语言"
   }
 };
+
+// Aggiornamento dicembre 2026: video, Campagna, alleanze.
+(function (T) {
+  var add = {
+    en: { video_kicker: "Watch", video_title: "Where it all begins",
+      story_text2: "Today an old prophecy speaks of a young wizard who will close the gates forever. Something is moving in the shadows of your school: follow the clues, solve the riddles and find out the truth.",
+      camp_kicker: "Campaign", camp_title: "A campaign full of mysteries", camp_text: "Hundreds of missions with riddles, logic puzzles, clues, keys, dialogue choices and duels. Every mission takes a few minutes: perfect to play a little every day.",
+      ally_kicker: "Alliances", ally_title: "Join an alliance", ally_text: "Team up with other players, chat together, take on alliance wars and defeat the weekly boss as a team.",
+      exam_li: "Rank exams with questions and a duel against a teacher",
+      more_1: "Chess and checkers with a season leaderboard and prizes", more_4: "A long story told in chapters", more_2: "5 passes full of rewards" },
+    it: { video_kicker: "Guarda", video_title: "Dove tutto ha inizio",
+      story_text2: "Oggi un'antica profezia parla di un giovane mago che chiuderà i cancelli per sempre. Qualcosa si muove nell'ombra della tua scuola: segui gli indizi, risolvi gli enigmi e scopri la verità.",
+      camp_kicker: "Campagna", camp_title: "Una campagna piena di misteri", camp_text: "Centinaia di missioni con rebus, enigmi di logica, indizi, chiavi, scelte nei dialoghi e duelli. Ogni missione dura pochi minuti: perfetta per giocare un po' ogni giorno.",
+      ally_kicker: "Alleanze", ally_title: "Entra in un'alleanza", ally_text: "Unisciti ad altri giocatori, chatta con loro, affronta le guerre tra alleanze e sconfiggi insieme il boss della settimana.",
+      exam_li: "Esami di rango con domande e un duello contro un professore",
+      more_1: "Scacchi e dama con classifica di stagione e premi", more_4: "Una lunga storia a capitoli", more_2: "5 pass pieni di premi" },
+    es: { video_kicker: "Mira", video_title: "Donde todo comienza",
+      story_text2: "Hoy, una antigua profecía habla de un joven mago que cerrará las puertas para siempre. Algo se mueve en las sombras de tu escuela: sigue las pistas, resuelve los enigmas y descubre la verdad.",
+      camp_kicker: "Campaña", camp_title: "Una campaña llena de misterios", camp_text: "Cientos de misiones con jeroglíficos, acertijos de lógica, pistas, llaves, decisiones en los diálogos y duelos. Cada misión dura pocos minutos: perfecta para jugar un poco cada día.",
+      ally_kicker: "Alianzas", ally_title: "Únete a una alianza", ally_text: "Forma equipo con otros jugadores, chatea con ellos, participa en guerras de alianzas y derrota juntos al jefe semanal.",
+      exam_li: "Exámenes de rango con preguntas y un duelo contra un profesor",
+      more_1: "Ajedrez y damas con clasificación de temporada y premios", more_4: "Una larga historia por capítulos", more_2: "5 pases llenos de recompensas" },
+    fr: { video_kicker: "Regarder", video_title: "Là où tout commence",
+      story_text2: "Aujourd'hui, une ancienne prophétie parle d'un jeune mage qui fermera les portes pour toujours. Quelque chose bouge dans l'ombre de ton école : suis les indices, résous les énigmes et découvre la vérité.",
+      camp_kicker: "Campagne", camp_title: "Une campagne pleine de mystères", camp_text: "Des centaines de missions avec rébus, énigmes de logique, indices, clés, choix de dialogue et duels. Chaque mission dure quelques minutes : parfait pour jouer un peu chaque jour.",
+      ally_kicker: "Alliances", ally_title: "Rejoins une alliance", ally_text: "Fais équipe avec d'autres joueurs, discute avec eux, participe aux guerres d'alliances et battez ensemble le boss de la semaine.",
+      exam_li: "Examens de rang avec questions et duel contre un professeur",
+      more_1: "Échecs et dames avec classement de saison et récompenses", more_4: "Une longue histoire en chapitres", more_2: "5 pass remplis de récompenses" },
+    de: { video_kicker: "Ansehen", video_title: "Wo alles beginnt",
+      story_text2: "Heute erzählt eine alte Prophezeiung von einem jungen Zauberer, der die Tore für immer schließen wird. In den Schatten deiner Schule regt sich etwas: Folge den Hinweisen, löse die Rätsel und finde die Wahrheit heraus.",
+      camp_kicker: "Kampagne", camp_title: "Eine Kampagne voller Geheimnisse", camp_text: "Hunderte Missionen mit Bilderrätseln, Logikrätseln, Hinweisen, Schlüsseln, Dialogentscheidungen und Duellen. Jede Mission dauert nur wenige Minuten: perfekt, um jeden Tag ein bisschen zu spielen.",
+      ally_kicker: "Allianzen", ally_title: "Tritt einer Allianz bei", ally_text: "Schließ dich anderen Spielern an, chattet zusammen, kämpft in Allianzkriegen und besiegt gemeinsam den Boss der Woche.",
+      exam_li: "Rangprüfungen mit Fragen und einem Duell gegen einen Lehrer",
+      more_1: "Schach und Dame mit Saison-Rangliste und Preisen", more_4: "Eine lange Geschichte in Kapiteln", more_2: "5 Pässe voller Belohnungen" },
+    pt: { video_kicker: "Assista", video_title: "Onde tudo começa",
+      story_text2: "Hoje, uma antiga profecia fala de um jovem mago que vai fechar os portões para sempre. Algo se move nas sombras da sua escola: siga as pistas, resolva os enigmas e descubra a verdade.",
+      camp_kicker: "Campanha", camp_title: "Uma campanha cheia de mistérios", camp_text: "Centenas de missões com charadas, enigmas de lógica, pistas, chaves, escolhas nos diálogos e duelos. Cada missão dura poucos minutos: perfeita para jogar um pouco todo dia.",
+      ally_kicker: "Alianças", ally_title: "Entre em uma aliança", ally_text: "Junte-se a outros jogadores, converse no chat, enfrente guerras entre alianças e derrotem juntos o chefe da semana.",
+      exam_li: "Exames de rank com perguntas e um duelo contra um professor",
+      more_1: "Xadrez e damas com ranking da temporada e prêmios", more_4: "Uma longa história em capítulos", more_2: "5 passes cheios de recompensas" },
+    zh: { video_kicker: "观看", video_title: "一切从这里开始",
+      story_text2: "如今，一则古老的预言提到，一位年轻的魔法师将永远关上大门。你的学院阴影中有东西在蠢蠢欲动：追寻线索，解开谜题，找出真相。",
+      camp_kicker: "战役", camp_title: "充满谜团的战役", camp_text: "数百个任务，包含字谜、逻辑谜题、线索、钥匙、对话选择和对决。每个任务只需几分钟，非常适合每天玩一会儿。",
+      ally_kicker: "联盟", ally_title: "加入联盟", ally_text: "与其他玩家组队、一起聊天、参加联盟战争，并携手击败每周首领。",
+      exam_li: "段位考试：答题并与老师对决",
+      more_1: "国际象棋和跳棋，附赛季排行榜和奖励", more_4: "分章节展开的长篇故事", more_2: "5 个奖励满满的通行证" }
+  };
+  Object.keys(add).forEach(function (l) { Object.assign(T[l], add[l]); });
+})(window.WR_TEXT);
