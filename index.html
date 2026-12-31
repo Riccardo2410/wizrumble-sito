@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wiz Rumble – A school of magic, card duels and adventure</title>
-<meta name="claude:search" content="Preview of the Wiz Rumble game website: a dark purple and gold landing page with the game logo over a painted castle, sections about the story, the school, lessons as mini-games, card duels, the cat companion and the characters. It works like a coming-soon page for a mobile game, in seven languages.">
-<meta name="description" content="Wiz Rumble is a fantasy adventure for smartphones: explore a school of magic, play lessons as mini-games and win strategic card duels. Coming soon.">
+<title>Wiz Rumble – Every legend starts at school</title>
+<meta name="claude:search" content="Preview of the Wiz Rumble website: an emotional coming-soon page in dark purple and gold, with the game logo over a painted castle, the intro trailer, a short teaser about the gates and three painted image tiles. It reads like a teaser site for a mobile game, in seven languages.">
+<meta name="description" content="Wiz Rumble: a world of magic is waiting for you. Coming soon to smartphones.">
 <meta property="og:title" content="Wiz Rumble">
-<meta property="og:description" content="A school of magic, lessons as mini-games and strategic card duels. Coming soon to smartphones.">
+<meta property="og:description" content="Every legend starts at school. Coming soon to smartphones.">
 <meta property="og:image" content="https://wizrumble.com/img/castello-montagna.webp">
 <link rel="icon" href="img/logo.webp">
 <link rel="stylesheet" href="style.css">
@@ -16,14 +16,6 @@
 
 <header class="top">
   <a href="#" class="top-logo"><img src="img/logo.webp" alt="Wiz Rumble"></a>
-  <nav class="top-nav">
-    <a href="#video" data-i18n="video_kicker">Watch</a>
-    <a href="#story" data-i18n="nav_story">Story</a>
-    <a href="#school" data-i18n="nav_school">School</a>
-    <a href="#lessons" data-i18n="nav_lessons">Lessons</a>
-    <a href="#duels" data-i18n="nav_duels">Duels</a>
-    <a href="#more" data-i18n="nav_more">More</a>
-  </nav>
   <label class="lang">
     <span class="sr" data-i18n="footer_lang">Language</span>
     <select id="lang" aria-label="Language">
@@ -44,127 +36,37 @@
   <div class="hero-in">
     <img class="hero-logo" src="img/logo.webp" alt="Wiz Rumble">
     <span class="badge" data-i18n="hero_badge">Coming soon to smartphones</span>
-    <h1 data-i18n="hero_title">Learn magic. Win duels. Save your school.</h1>
-    <p data-i18n="hero_text">A colorful fantasy adventure: explore a school of magic, turn every lesson into a mini-game and beat your rivals in strategic card duels.</p>
-    <a class="btn" href="#story" data-i18n="hero_cta">Discover the game</a>
+    <h1 data-i18n="hero_title">Every legend starts at school.</h1>
+    <p data-i18n="hero_text"></p>
+    <a class="btn" href="#video" data-i18n="hero_cta">Watch the trailer</a>
   </div>
-  <a class="scroll" href="#story" aria-label="Scroll"></a>
+  <a class="scroll" href="#video" aria-label="Scroll"></a>
 </section>
 
 <section id="video" class="video">
   <div class="video-in reveal">
-    <span class="kicker" data-i18n="video_kicker">Watch</span>
     <h2 data-i18n="video_title">Where it all begins</h2>
     <div class="video-box"><video controls playsinline preload="none" poster="img/intro-poster.webp" src="img/intro.mp4"></video></div>
   </div>
 </section>
 
-<section id="story" class="story">
+<section class="story">
   <div class="story-in reveal">
-    <span class="kicker" data-i18n="story_kicker">The story</span>
-    <h2 data-i18n="story_title">The gates are about to open again</h2>
-    <p data-i18n="story_text1"></p>
-    <p data-i18n="story_text2"></p>
+    <h2 data-i18n="story_title"></h2>
+    <p data-i18n="story_text"></p>
   </div>
 </section>
 
-<section id="school" class="feat">
-  <div class="feat-text reveal">
-    <span class="kicker" data-i18n="school_kicker">Explore</span>
-    <h2 data-i18n="school_title"></h2>
-    <p data-i18n="school_text"></p>
-    <ul class="ticks">
-      <li data-i18n="school_li1"></li>
-      <li data-i18n="school_li2"></li>
-      <li data-i18n="school_li3"></li>
-    </ul>
-  </div>
-  <div class="feat-media reveal">
-    <div class="phone"><img src="img/shot-cortile.webp" alt="" loading="lazy"></div>
-  </div>
-</section>
-
-<section id="lessons" class="feat flip">
-  <div class="feat-text reveal">
-    <span class="kicker" data-i18n="lessons_kicker">Lessons</span>
-    <h2 data-i18n="lessons_title"></h2>
-    <p data-i18n="lessons_text"></p>
-    <ul class="ticks">
-      <li data-i18n="lessons_li1"></li>
-      <li data-i18n="lessons_li2"></li>
-      <li data-i18n="lessons_li3"></li>
-      <li data-i18n="exam_li"></li>
-    </ul>
-  </div>
-  <div class="feat-media reveal">
-    <div class="phone"><img src="img/shot-aula.webp" alt="" loading="lazy"></div>
-  </div>
-</section>
-
-<section id="duels" class="duels">
-  <div class="duels-in reveal">
-    <span class="kicker" data-i18n="duels_kicker">Duels</span>
-    <h2 data-i18n="duels_title"></h2>
-    <p class="lead" data-i18n="duels_text"></p>
-    <div class="cards">
-      <figure class="card fire"><img src="img/carta-01-ictus-flammae.webp" alt="" loading="lazy"><figcaption data-i18n="duels_fire"></figcaption></figure>
-      <figure class="card bolt"><img src="img/carta-05-fulmen.webp" alt="" loading="lazy"><figcaption data-i18n="duels_lightning"></figcaption></figure>
-      <figure class="card energy"><img src="img/carta-09-radius.webp" alt="" loading="lazy"><figcaption data-i18n="duels_energy"></figcaption></figure>
-    </div>
-    <ul class="ticks row">
-      <li data-i18n="duels_li1"></li>
-      <li data-i18n="duels_li2"></li>
-      <li data-i18n="duels_li3"></li>
-    </ul>
-  </div>
-</section>
-
-<section class="duo">
-  <div class="tile reveal">
-    <img class="tile-img" src="img/gatto.webp" alt="" loading="lazy">
-    <span class="kicker" data-i18n="pet_kicker">Companion</span>
-    <h3 data-i18n="pet_title"></h3>
-    <p data-i18n="pet_text"></p>
-  </div>
-  <div class="tile reveal">
-    <img class="tile-img wide" src="img/personaggi.webp" alt="" loading="lazy">
-    <span class="kicker" data-i18n="hero2_kicker">Your wizard</span>
-    <h3 data-i18n="hero2_title"></h3>
-    <p data-i18n="hero2_text"></p>
-  </div>
-</section>
-
-<section class="duo">
-  <div class="tile reveal">
-    <img class="tile-cover" src="img/cancelli-orizzontale.webp" alt="" loading="lazy">
-    <span class="kicker" data-i18n="camp_kicker">Campaign</span>
-    <h3 data-i18n="camp_title"></h3>
-    <p data-i18n="camp_text"></p>
-  </div>
-  <div class="tile reveal">
-    <img class="tile-cover" src="img/viale-ingresso.webp" alt="" loading="lazy">
-    <span class="kicker" data-i18n="ally_kicker">Alliances</span>
-    <h3 data-i18n="ally_title"></h3>
-    <p data-i18n="ally_text"></p>
-  </div>
-</section>
-
-<section id="more" class="more">
-  <h2 class="reveal" data-i18n="more_title">And there is more</h2>
-  <div class="chips reveal">
-    <div class="chip"><span>♞</span><b data-i18n="more_1"></b></div>
-    <div class="chip"><span>🎟️</span><b data-i18n="more_2"></b></div>
-    <div class="chip"><span>✅</span><b data-i18n="more_3"></b></div>
-    <div class="chip"><span>📖</span><b data-i18n="more_4"></b></div>
-    <div class="chip"><span>✉️</span><b data-i18n="more_5"></b></div>
-    <div class="chip"><span>🌍</span><b data-i18n="more_6"></b></div>
-  </div>
+<section class="moods">
+  <figure class="mood reveal"><img src="img/cortile.webp" alt="" loading="lazy"><figcaption><h3 data-i18n="t1_title"></h3><p data-i18n="t1_text"></p></figcaption></figure>
+  <figure class="mood reveal"><div class="mood-pet"><img src="img/gatto.webp" alt="" loading="lazy"></div><figcaption><h3 data-i18n="t2_title"></h3><p data-i18n="t2_text"></p></figcaption></figure>
+  <figure class="mood reveal"><img src="img/carta-01-ictus-flammae.webp" alt="" loading="lazy"><figcaption><h3 data-i18n="t3_title"></h3><p data-i18n="t3_text"></p></figcaption></figure>
 </section>
 
 <section class="cta">
   <div class="cta-bg"></div>
   <div class="cta-in reveal">
-    <h2 data-i18n="cta_title">Wiz Rumble is on its way</h2>
+    <h2 data-i18n="cta_title">Your story begins soon.</h2>
     <p data-i18n="cta_text"></p>
     <a class="btn" href="mailto:game@wizrumble.com">game@wizrumble.com</a>
   </div>
@@ -172,7 +74,6 @@
 
 <footer class="foot">
   <img src="img/logo.webp" alt="Wiz Rumble">
-  <p class="note" data-i18n="shot_note">Images from the game in development.</p>
   <p><a href="privacy.html" data-i18n="footer_privacy">Privacy Policy</a> · <a href="mailto:game@wizrumble.com">game@wizrumble.com</a></p>
   <p class="copy">© 2026 Wiz Rumble</p>
 </footer>

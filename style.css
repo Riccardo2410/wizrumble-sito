@@ -94,3 +94,15 @@ h2{font-size:clamp(1.9rem,4.5vw,3rem)}h3{font-size:1.6rem}
 .video-box{margin-top:24px;border-radius:24px;padding:8px;background:linear-gradient(160deg,#ffd76a,#a86a10);box-shadow:0 30px 70px #000b,0 0 90px #7b4dff44}
 .video-box video{display:block;width:100%;aspect-ratio:1560/720;border-radius:18px;background:#000}
 .tile-cover{width:calc(100% + 60px);max-width:none;height:200px;object-fit:cover;margin:-30px -30px 18px;border-radius:28px 28px 0 0}
+/* versione emozionale */
+.lang{margin-left:auto}
+.story{padding:160px 6vw}.story p{font-size:1.3rem;max-width:640px;margin:auto}
+.moods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;max-width:1200px;margin:auto;padding:90px 6vw}
+@media(max-width:820px){.moods{grid-template-columns:1fr}}
+.mood{position:relative;margin:0;aspect-ratio:3/4;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px #000a,0 0 0 1px #ffc94a44}
+.mood>img,.mood-pet{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.mood-pet{background:radial-gradient(circle at 50% 40%,#6b45cf,#1c0e40 75%);display:grid;place-items:center}
+.mood-pet img{width:85%;height:auto;filter:drop-shadow(0 20px 30px #000a)}
+.mood:hover>img,.mood:hover .mood-pet{transform:scale(1.06)}
+.mood figcaption{position:absolute;inset:auto 0 0;padding:70px 24px 26px;background:linear-gradient(180deg,transparent,#140a2ef2 60%)}
+.mood h3{margin:0 0 4px}.mood p{margin:0;color:var(--tenue);font-style:italic}
